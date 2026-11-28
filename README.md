@@ -18,5 +18,6 @@ Start an interactive Python session (`py` or `python`) and import `ellipse`:
 
 ```python
 >>> import ellipse as el
+```
 
 *(i didnt have any ideas for a readme so i asked gemini to create one)*
