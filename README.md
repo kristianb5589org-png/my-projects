@@ -15,6 +15,7 @@ Download `ellipse.py` and place it in your working directory (or anywhere on you
 ## Usage
 
 Start an interactive Python session (`py` or `python`) and import `ellipse`:
+> **Note:** The >>> was supposed to be a mark of being ran in the standard interactive Python terminal/REPL so if you use it in a python script delete the `>>>`
 
 ```python
 >>> import ellipse as el
